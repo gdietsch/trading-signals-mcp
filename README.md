@@ -1,5 +1,7 @@
 # Trading Signals MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gdietsch-trading-signals-mcp-8ebf63b0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gdietsch-trading-signals-mcp-8ebf63b0)
+
 [![gdietsch/trading-signals-mcp MCP server](https://glama.ai/mcp/servers/gdietsch/trading-signals-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gdietsch/trading-signals-mcp)
 [![Trading Signals Toolkit MCP connector](https://glama.ai/mcp/connectors/com.incomefather.signals/trading-signals-toolkit/badges/score.svg)](https://glama.ai/mcp/connectors/com.incomefather.signals/trading-signals-toolkit)
 
